@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <AssemblyName>ScpSl.PlayerInfoHint</AssemblyName>
+    <RootNamespace>ScpSl.PlayerInfoHint</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="EXILED" Version="8.*" />
+    <PackageReference Include="MEC" Version="1.*" />
+  </ItemGroup>
+</Project>
